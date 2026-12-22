@@ -257,6 +257,7 @@ Each extra is generated from the same palette. Run `./scripts/build` to regenera
 | [Tailwind CSS (v4)](https://tailwindcss.com) | [extras/tailwindv4](extras/tailwindv4) |
 | [Terminator](https://gnome-terminator.readthedocs.io/en/latest/config.html) | [extras/terminator](extras/terminator) |
 | [Termux](https://termux.dev/) | [extras/termux](extras/termux) |
+| [Thymer](https://thymer.com) | [extras/thymer](extras/thymer) |
 | [Tilix](https://github.com/gnunn1/tilix) | [extras/tilix](extras/tilix) |
 | [Tmux](https://github.com/tmux/tmux/wiki) | [extras/tmux](extras/tmux) |
 | [Vim](https://vimhelp.org/) | [extras/vim](extras/vim) |

@@ -1,0 +1,12 @@
+{
+  "id": "pungrumpy.vercel",
+  "name": "Vercel",
+  "author": "PunGrumpy",
+  "version": "1.0.0",
+  "description": "Vercel's Geist colors for Thymer, set in Geist Mono.",
+  "homepage": "https://github.com/PunGrumpy/vercel.nvim",
+  "variants": [
+    { "id": "vercel-dark", "name": "Vercel Dark", "appearance": "dark", "css": "vercel_dark.css" },
+    { "id": "vercel-light", "name": "Vercel Light", "appearance": "light", "css": "vercel_light.css" }
+  ]
+}

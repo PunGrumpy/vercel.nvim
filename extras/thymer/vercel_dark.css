@@ -1,0 +1,263 @@
+/* Vercel theme for Thymer (dark).
+ * Settings > Theme > Add theme > Install from URL:
+ * https://github.com/PunGrumpy/vercel.nvim/blob/main/extras/thymer/thymer-theme.json
+ */
+
+/* Geist Mono has no Thai glyphs. Sukhumvit Set ships with macOS and looks small beside Geist Mono at 100%. */
+@font-face { font-family: "Geist Thai"; src: local("SukhumvitSet-Text"); font-weight: 400; size-adjust: 116%; unicode-range: U+0E00-0E7F; }
+@font-face { font-family: "Geist Thai"; src: local("SukhumvitSet-Medium"); font-weight: 500; size-adjust: 116%; unicode-range: U+0E00-0E7F; }
+@font-face { font-family: "Geist Thai"; src: local("SukhumvitSet-SemiBold"); font-weight: 600; size-adjust: 116%; unicode-range: U+0E00-0E7F; }
+@font-face { font-family: "Geist Thai"; src: local("SukhumvitSet-Bold"); font-weight: 700; size-adjust: 116%; unicode-range: U+0E00-0E7F; }
+
+html:root {
+  color-scheme: dark;
+
+  --color-bg-50: #a0a0a0;
+  --color-bg-100: #808080;
+  --color-bg-150: #707070;
+  --color-bg-200: #606060;
+  --color-bg-300: #454545;
+  --color-bg-400: #2e2e2e;
+  --color-bg-500: #242424;
+  --color-bg-600: #1a1a1a;
+  --color-bg-700: #000000;
+  --color-bg-800: #000000;
+  --color-bg-900: #000000;
+  --color-bg-950: #000000;
+  --color-blue-50: #47a8ff;
+  --color-blue-100: #47a8ff;
+  --color-blue-200: #47a8ff;
+  --color-blue-300: #47a8ff;
+  --color-blue-400: #006efe;
+  --color-blue-500: #0058cb;
+  --color-blue-600: #00449d;
+  --color-blue-700: #003272;
+  --color-blue-800: #00214c;
+  --color-blue-900: #00142e;
+  --color-blue-950: #000b19;
+  --color-cyan-50: #24bcdb;
+  --color-cyan-100: #24bcdb;
+  --color-cyan-200: #24bcdb;
+  --color-cyan-300: #24bcdb;
+  --color-cyan-400: #008cca;
+  --color-cyan-500: #0070a2;
+  --color-cyan-600: #00577d;
+  --color-cyan-700: #003f5b;
+  --color-cyan-800: #002a3d;
+  --color-cyan-900: #001924;
+  --color-cyan-950: #000e14;
+  --color-fuchsia-50: #e260c4;
+  --color-fuchsia-100: #e260c4;
+  --color-fuchsia-200: #e260c4;
+  --color-fuchsia-300: #e260c4;
+  --color-fuchsia-400: #c336ac;
+  --color-fuchsia-500: #9c2b8a;
+  --color-fuchsia-600: #79216b;
+  --color-fuchsia-700: #58184d;
+  --color-fuchsia-800: #3b1034;
+  --color-fuchsia-900: #230a1f;
+  --color-fuchsia-950: #140511;
+  --color-green-50: #00ca50;
+  --color-green-100: #00ca50;
+  --color-green-200: #00ca50;
+  --color-green-300: #00ca50;
+  --color-green-400: #00ac3a;
+  --color-green-500: #008a2e;
+  --color-green-600: #006b24;
+  --color-green-700: #004d1a;
+  --color-green-800: #003411;
+  --color-green-900: #001f0a;
+  --color-green-950: #001106;
+  --color-indigo-50: #868dfd;
+  --color-indigo-100: #868dfd;
+  --color-indigo-200: #868dfd;
+  --color-indigo-300: #868dfd;
+  --color-indigo-400: #4a57ea;
+  --color-indigo-500: #3b46bb;
+  --color-indigo-600: #2e3691;
+  --color-indigo-700: #212769;
+  --color-indigo-800: #161a46;
+  --color-indigo-900: #0d102a;
+  --color-indigo-950: #070917;
+  --color-lime-50: #80bc28;
+  --color-lime-100: #80bc28;
+  --color-lime-200: #80bc28;
+  --color-lime-300: #80bc28;
+  --color-lime-400: #80ad1d;
+  --color-lime-500: #668a17;
+  --color-lime-600: #4f6b12;
+  --color-lime-700: #3a4e0d;
+  --color-lime-800: #263409;
+  --color-lime-900: #171f05;
+  --color-lime-950: #0d1103;
+  --color-orange-50: #ff9300;
+  --color-orange-100: #ff9300;
+  --color-orange-200: #ff9300;
+  --color-orange-300: #ff9300;
+  --color-orange-400: #ff9300;
+  --color-orange-500: #cc7600;
+  --color-orange-600: #9e5b00;
+  --color-orange-700: #734200;
+  --color-orange-800: #4d2c00;
+  --color-orange-900: #2e1a00;
+  --color-orange-950: #1a0f00;
+  --color-pink-50: #ff4d8d;
+  --color-pink-100: #ff4d8d;
+  --color-pink-200: #ff4d8d;
+  --color-pink-300: #ff4d8d;
+  --color-pink-400: #f12b82;
+  --color-pink-500: #c12268;
+  --color-pink-600: #951b51;
+  --color-pink-700: #6c133b;
+  --color-pink-800: #480d27;
+  --color-pink-900: #2b0817;
+  --color-pink-950: #18040d;
+  --color-primary-50: #47a8ff;
+  --color-primary-100: #47a8ff;
+  --color-primary-200: #47a8ff;
+  --color-primary-300: #47a8ff;
+  --color-primary-400: #47a8ff;
+  --color-primary-500: #47a8ff;
+  --color-primary-600: #2c689e;
+  --color-primary-700: #204c73;
+  --color-primary-800: #15324d;
+  --color-primary-900: #0d1e2e;
+  --color-primary-950: #07111a;
+  --color-purple-50: #c472fb;
+  --color-purple-100: #c472fb;
+  --color-purple-200: #c472fb;
+  --color-purple-300: #c472fb;
+  --color-purple-400: #9440d5;
+  --color-purple-500: #7633aa;
+  --color-purple-600: #5c2884;
+  --color-purple-700: #431d60;
+  --color-purple-800: #2c1340;
+  --color-purple-900: #1b0c26;
+  --color-purple-950: #0f0615;
+  --color-red-50: #ff565f;
+  --color-red-100: #ff565f;
+  --color-red-200: #ff565f;
+  --color-red-300: #ff565f;
+  --color-red-400: #f13242;
+  --color-red-500: #c12835;
+  --color-red-600: #951f29;
+  --color-red-700: #6c171e;
+  --color-red-800: #480f14;
+  --color-red-900: #2b090c;
+  --color-red-950: #180507;
+  --color-rose-50: #ff5276;
+  --color-rose-100: #ff5276;
+  --color-rose-200: #ff5276;
+  --color-rose-300: #ff5276;
+  --color-rose-400: #f12f62;
+  --color-rose-500: #c1264e;
+  --color-rose-600: #951d3d;
+  --color-rose-700: #6c152c;
+  --color-rose-800: #480e1d;
+  --color-rose-900: #2b0812;
+  --color-rose-950: #18050a;
+  --color-sky-50: #36b2ed;
+  --color-sky-100: #36b2ed;
+  --color-sky-200: #36b2ed;
+  --color-sky-300: #36b2ed;
+  --color-sky-400: #007de4;
+  --color-sky-500: #0064b6;
+  --color-sky-600: #004e8d;
+  --color-sky-700: #003867;
+  --color-sky-800: #002644;
+  --color-sky-900: #001729;
+  --color-sky-950: #000d17;
+  --color-teal-50: #00cfb7;
+  --color-teal-100: #00cfb7;
+  --color-teal-200: #00cfb7;
+  --color-teal-300: #00cfb7;
+  --color-teal-400: #00aa95;
+  --color-teal-500: #008877;
+  --color-teal-600: #00695c;
+  --color-teal-700: #004d43;
+  --color-teal-800: #00332d;
+  --color-teal-900: #001f1b;
+  --color-teal-950: #00110f;
+  --color-text-50: #ededed;
+  --color-text-100: #ededed;
+  --color-text-200: #ededed;
+  --color-text-300: #ededed;
+  --color-text-400: #ededed;
+  --color-text-500: #c7c7c7;
+  --color-text-600: #a0a0a0;
+  --color-text-700: #808080;
+  --color-text-800: #808080;
+  --color-text-900: #454545;
+  --color-text-950: #2e2e2e;
+  --color-yellow-50: #ffae00;
+  --color-yellow-100: #ffae00;
+  --color-yellow-200: #ffae00;
+  --color-yellow-300: #ffae00;
+  --color-yellow-400: #ffae00;
+  --color-yellow-500: #cc8b00;
+  --color-yellow-600: #9e6c00;
+  --color-yellow-700: #734e00;
+  --color-yellow-800: #4d3400;
+  --color-yellow-900: #2e1f00;
+  --color-yellow-950: #1a1100;
+  --color-bg-500-50: #2e2e2e80;
+  --color-bg-950-50: #000000cc;
+  --color-primary-400-10: #47a8ff1a;
+  --color-primary-400-70: #47a8ffb3;
+  --color-primary-200-50: #47a8ff80;
+  --color-primary-950-20: #07111a33;
+  --color-primary-text-100: #ededed;
+
+  --font-mono: "Geist Mono", "GeistMono Nerd Font Mono", "Geist Thai", "Noto Sans Thai", ui-monospace, Menlo, Consolas, monospace;
+  --font-sans: var(--font-mono);
+  --font-weight-normal: 400;
+  --radius-normal: 6px;
+  --radius-larger: 8px;
+
+  --divider-color: #2e2e2e;
+  --thin-divider-color: #2e2e2e;
+  --panel-sizer-border-color: #2e2e2e;
+  --panel-title-bottom-border: #2e2e2e;
+  --cards-border-color: #2e2e2e;
+  --modal-border: #2e2e2e;
+  --cmdpal-border-color: #2e2e2e;
+  --sidebar-toggler-border: #2e2e2e;
+
+  --side-bg-active-focus: #2e2e2e;
+  --side-fg-active-focus: #ededed;
+  --cmdpal-bg-color: #000000;
+  --cmdpal-selected-bg-color: #2e2e2e;
+  --cmdpal-selected-fg-color: #ededed;
+  --select-bg-color: #2e2e2e;
+  --select-fg-color: #ededed;
+  --selection-bg: #003674;
+  --selection-fg: #ededed;
+  --ed-selection-self-bg: #003674;
+
+  --button-primary-bg-color: #ededed;
+  --button-primary-border-color: #ededed;
+  --button-primary-fg-color: #000000;
+  --button-primary-bg-hover-color: #a0a0a0;
+  --button-primary-border-hover-color: #a0a0a0;
+
+  --link-color: #47a8ff;
+  --link-hover-color: #006efe;
+  --link-visited-color: #47a8ff;
+  --tag-fg-color: #47a8ff;
+  --tag-bg-color: #0d1e2e;
+  --text-ok: #00ca50;
+  --text-status-online: #00ca50;
+  --text-warning: #ffae00;
+  --text-error: #ff565f;
+  --text-status-error: #ff565f;
+}
+
+/* Thymer hardcodes the highlight.js colors. */
+html:root :is(.hljs-comment, .hljs-quote) { color: #a0a0a0; }
+html:root :is(.hljs-keyword, .hljs-operator, .hljs-tag) { color: #ff4d8d; }
+html:root :is(.hljs-string, .hljs-regexp, .hljs-addition) { color: #00ca50; }
+html:root :is(.hljs-title, .hljs-name, .hljs-section, .hljs-type) { color: #c472fb; }
+html:root :is(.hljs-number, .hljs-literal, .hljs-attr, .hljs-attribute, .hljs-built_in) { color: #47a8ff; }
+html:root :is(.hljs-meta, .hljs-symbol) { color: #ff9300; }
+html:root :is(.hljs-variable, .hljs-params, .hljs-subst) { color: #ededed; }
+html:root .hljs-deletion { color: #ff565f; }
